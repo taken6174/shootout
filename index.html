@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOOT OUT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+  <div class="top-bar">
+
+    <div class="hud-box">
+      <div class="hud-label">SCORE</div>
+      <div class="hud-value" id="score">0</div>
+    </div>
+
+    <div class="hud-box">
+      <div class="hud-label">MULTI</div>
+      <div class="hud-value" id="multi">1x</div>
+    </div>
+
+    <div class="hud-box">
+      <div class="hud-label">ROUND</div>
+      <div class="hud-value" id="round">1 / 8</div>
+    </div>
+
+    <div class="hud-box">
+      <div class="hud-label">OPEN</div>
+      <div class="hud-value" id="open">0 / 20</div>
+    </div>
+
+  </div>
+
+  <div class="title">
+    SHOOT OUT
+  </div>
+
+  <div
+    class="round-banner"
+    id="roundBanner"
+  >
+    ROUND 1
+  </div>
+
+  <div class="throw-history">
+
+    <div class="throw-slot" id="slot1">
+      -
+    </div>
+
+    <div class="throw-slot" id="slot2">
+      -
+    </div>
+
+    <div class="throw-slot" id="slot3">
+      -
+    </div>
+
+  </div>
+
+  <div class="multi-buttons">
+
+    <button
+      id="m1"
+      onclick="selectMultiplier(1,this)"
+    >
+      SINGLE
+    </button>
+
+    <button
+      id="m2"
+      onclick="selectMultiplier(2,this)"
+    >
+      DOUBLE
+    </button>
+
+    <button
+      id="m3"
+      onclick="selectMultiplier(3,this)"
+    >
+      TRIPLE
+    </button>
+
+  </div>
+
+  <div class="main-area">
+
+    <div
+      class="number-grid"
+      id="numberGrid"
+    ></div>
+
+    <div class="side-panel">
+
+      <div class="score-view">
+
+        <div class="side-title">
+          LAST SCORE
+        </div>
+
+        <div
+          class="big-score"
+          id="lastScore"
+        >
+          +0
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="bottom-buttons">
+
+    <button onclick="outBoard()">
+      OUT
+    </button>
+
+    <button onclick="undo()">
+      UNDO
+    </button>
+
+  </div>
+
+</div>
+
+<div
+  class="effect-text"
+  id="effectText"
+></div>
+
+<div
+  class="combo-text"
+  id="comboText"
+></div>
+
+<div
+  class="flash"
+  id="flash"
+></div>
+
+<div
+  class="result-screen hidden"
+  id="resultScreen"
+>
+
+  <div class="result-box">
+
+    <div class="result-title">
+      RESULT
+    </div>
+
+    <div class="result-score">
+      <span id="finalScore">
+        0
+      </span>
+    </div>
+
+    <div class="result-data">
+      MAX MULTI :
+      <span id="finalMulti">
+        1x
+      </span>
+    </div>
+
+    <div class="result-data">
+      OPEN :
+      <span id="finalOpen">
+        0 / 20
+      </span>
+    </div>
+
+    <button onclick="restartGame()">
+      PLAY AGAIN
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
